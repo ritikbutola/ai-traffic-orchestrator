@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="refresh" content="0; url=./index.html" />
+    <title>Redirecting...</title>
+  </head>
+  <body>
+    <p>Redirecting...</p>
+    <script>
+      // Client-side redirect for deep links on GitHub Pages
+      const redirect = () => {
+        const l = window.location;
+        // If hosted at /<repo>/ preserve path after repo name
+        const path = l.pathname;
+        // Replace 404.html with index.html keeping query/hash
+        if (!path.endsWith('index.html')) {
+          const newUrl = path.replace('404.html', '') + (l.search || '') + (l.hash || '');
+          window.location.replace(newUrl || '/');
+        }
+      };
+      redirect();
+    </script>
+  </body>
+</html>
