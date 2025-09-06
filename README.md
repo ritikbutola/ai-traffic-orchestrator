@@ -2,6 +2,9 @@
 
 Adaptive traffic management & violation monitoring dashboard (frontend demo) built with React + TypeScript + Vite. Provides a modular foundation to plug in real Computer Vision (CV) detection, Reinforcement Learning (RL) signal optimization, and policy / compliance workflows.
 
+![CI](https://img.shields.io/github/actions/workflow/status/ritikbutola/ai-traffic-orchestrator/ci.yml?branch=main&label=CI)
+![Deploy](https://img.shields.io/github/actions/workflow/status/ritikbutola/ai-traffic-orchestrator/deploy-pages.yml?branch=main&label=Pages)
+
 ## ✨ Current Feature Set
 - React 18 + TypeScript + Vite + TailwindCSS
 - Modular routing: Dashboard, Live, Analytics (stub), Violations, Vehicles, Policy, Settings, Audit
@@ -109,6 +112,13 @@ npm run build
 # Upload dist/ to CDN (Netlify, Vercel, S3+CloudFront, etc.)
 ```
 For containerization create a Dockerfile (multi-stage: node build -> nginx serve).
+
+### GitHub Pages (Automated)
+1. Ensure repository name matches badge URLs (update if forked).
+2. Push to `main`; workflow `Deploy (GitHub Pages)` builds & publishes.
+3. In repo Settings > Pages: set source to GitHub Actions (if not automatic).
+4. App will be served at: `https://<username>.github.io/<repo>/`.
+5. If using client-side routing, configure 404 redirect (add a `404.html` copy of `index.html` if needed).
 
 ## 🤝 Contributing
 PRs welcome. Please:
