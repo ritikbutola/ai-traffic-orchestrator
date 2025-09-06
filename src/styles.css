@@ -1,0 +1,10 @@
+@import './app/theme/theme.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { font-family: ui-sans-serif, system-ui, sans-serif; }
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.22); border-radius: 8px; }

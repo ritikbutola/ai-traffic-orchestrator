@@ -1,0 +1,17 @@
+:root {
+  --color-bg: 16 16 20;
+  --color-bg-alt: 28 28 34;
+  --color-border: 60 60 70;
+  --color-accent: 16 185 129;
+  --color-danger: 244 63 94;
+}
+.dark {
+  --color-bg: 16 16 20;
+  --color-bg-alt: 34 34 40;
+  --color-border: 70 70 82;
+  --color-accent: 16 185 129;
+  --color-danger: 244 63 94;
+}
+body {
+  background-color: rgb(var(--color-bg));
+}
